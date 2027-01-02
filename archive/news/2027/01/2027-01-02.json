@@ -1,7 +1,97 @@
 {
   "date": "2027-01-02",
-  "count": 1222,
+  "count": 1232,
   "items": [
+    {
+      "id": "mkt:01a2d720-51f5-7772-a662-f0e8b5515f2d",
+      "time": "2027-01-02 23:59:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "White House press secretary Waltz said people were eager to drive a wedge between the president and vice president. He said it was wise and prudent for them not to appear together and that they remained in close communication."
+    },
+    {
+      "id": "5316459",
+      "time": "2027-01-02 23:58:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "【古巴國家主席譴責美以襲擊伊朗】古巴國家主席迪亞斯-卡內爾2日譴責美國與以色列對伊朗的新一輪襲擊，表示美以完全無視國際法，侵犯伊朗主權，加劇了中東局勢的不穩定。（新華社）"
+    },
+    {
+      "id": "5316458",
+      "time": "2027-01-02 23:58:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊：昨夜革命衛隊航空航天部隊的導彈擊中了約旦阿茲拉克空軍基地。"
+    },
+    {
+      "id": "5316457",
+      "time": "2027-01-02 23:58:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮新聞秘書沃爾茨：（你們）大家最熱衷於做的一件事，就是試圖在總統和副總統之間製造矛盾。我認為二人不同時現身是明智且穩妥的安排，他們一直在就此事保持密切溝通。"
+    },
+    {
+      "id": "5316456",
+      "time": "2027-01-02 23:57:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱打擊8艘“違規”船隻】伊朗伊斯蘭革命衛隊海軍2日發表宣告說，8艘無視伊方警告的“違規”船隻在波斯灣和阿曼灣遭到打擊。伊朗革命衛隊稍早前要求所有油輪1小時內駛離波斯灣和阿曼灣的碼頭。宣告說，隨著期限結束，8艘無視警告的船隻遭到打擊，其中包括6艘油輪和2艘液化氣運輸船，涉事船隻發生爆炸。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d71e-1057-7772-a662-ee26b786c27e",
+      "time": "2027-01-02 23:56:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Iran’s Islamic Revolutionary Guard Corps said missiles fired by its Aerospace Force struck Jordan’s Azraq Air Base last night."
+    },
+    {
+      "id": "mkt:01a2d71d-acd8-7772-a662-e392c9b96d5b",
+      "time": "2027-01-02 23:56:15",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Two senior Israeli officials said Israel assesses that fighting with Iran will continue for at least a week."
+    },
+    {
+      "id": "5316455",
+      "time": "2027-01-02 23:55:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "兩名以色列高階官員表示，以色列評估與伊朗的戰鬥將持續至少一週。"
+    },
+    {
+      "id": "mkt:01a2d71d-3657-7772-a662-d9f415cbb0a4",
+      "time": "2027-01-02 23:55:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "White House press secretary Waltz said Iranian Foreign Minister Araghchi had not given a genuine explanation for why Iran would not sit down and talk directly with the United States."
+    },
+    {
+      "id": "5316454",
+      "time": "2027-01-02 23:55:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【科威特傷亡更新：3埃及人遇難，受傷人數升至12人】科威特衛生部最新通報顯示，伊朗襲擊科威特造成的受傷人數已升至12人。科威特當局此前證實，3名埃及公民於週六遇難，並稱在美國和以色列恢復對伊朗的打擊後，伊朗的襲擊針對了居民區和民用設施。"
+    },
     {
       "id": "5316453",
       "time": "2027-01-02 23:55:05",
