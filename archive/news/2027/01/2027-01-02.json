@@ -1,7 +1,2633 @@
 {
   "date": "2027-01-02",
-  "count": 914,
+  "count": 1215,
   "items": [
+    {
+      "id": "5316448",
+      "time": "2027-01-02 23:51:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：總統特朗普一直非常堅定，他們（伊朗）絕不會擁有核武器。"
+    },
+    {
+      "id": "mkt:01a2d718-a877-7772-a662-c17d460d74b3",
+      "time": "2027-01-02 23:50:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Syria’s Foreign Ministry said more than one missile landed on its territory, causing no casualties or damage."
+    },
+    {
+      "id": "5316447",
+      "time": "2027-01-02 23:50:26",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "記者：美國民眾是否應該為這些事態發展帶來的經濟後果做好準備？\n\n白宮新聞秘書沃爾茨：伊朗政權才應該為經濟後果做好準備。"
+    },
+    {
+      "id": "mkt:01a2d718-20ed-7772-a662-bb9276130a2b",
+      "time": "2027-01-02 23:50:12",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Iran’s IRGC says 8 vessels struck in Persian Gulf and Gulf of Oman】Iran’s Islamic Revolutionary Guard Corps Navy said eight vessels that ignored warnings were struck in the past hour after its deadline for tankers to stay away from oil terminals expired, citing US and Israeli military actions. The vessels included six tankers and two LPG carriers; three were hit in the Gulf of Oman and five near Persian Gulf oil terminals. The IRGC Navy warned all tankers to leave the terminal areas in both gulfs immediately or face strikes."
+    },
+    {
+      "id": "5316446",
+      "time": "2027-01-02 23:49:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿曼首都馬斯喀特據報發生爆炸，多名當地人士稱幾分鐘前聽到兩次爆炸聲。目前尚不清楚襲擊目標是什麼，也不清楚目標是該市還是近海船隻。阿曼當局尚未釋出官方訊息。"
+    },
+    {
+      "id": "5316445",
+      "time": "2027-01-02 23:49:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮新聞秘書沃爾茨：好總統保障當代人的安全，偉大的總統保障下一代人的安全。"
+    },
+    {
+      "id": "5316444",
+      "time": "2027-01-02 23:48:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴林釋出潛在威脅警報。"
+    },
+    {
+      "id": "5316443",
+      "time": "2027-01-02 23:48:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：伊朗外長阿拉格齊未能真正解釋為何他們不願直接與我們坐下來談。"
+    },
+    {
+      "id": "5316441",
+      "time": "2027-01-02 23:47:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：伊朗執意謀求核武器。"
+    },
+    {
+      "id": "mkt:01a2d716-01a3-7772-a662-b506197acafc",
+      "time": "2027-01-02 23:47:52",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Saudi Energy Ministry says the Ras Tanura refinery and Tanajib gas plant were attacked; damage is being assessed."
+    },
+    {
+      "id": "5316440",
+      "time": "2027-01-02 23:47:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "卡達表示，已攔截來自伊朗的多枚導彈和無人機。"
+    },
+    {
+      "id": "mkt:01a2d715-4d9e-7772-a662-ad1b93f93fe8",
+      "time": "2027-01-02 23:47:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "White House press secretary Walz said Trump had declared a deal with Iran off."
+    },
+    {
+      "id": "5316438",
+      "time": "2027-01-02 23:47:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：特朗普表示與伊朗的協議已告吹。"
+    },
+    {
+      "id": "5316437",
+      "time": "2027-01-02 23:45:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊海軍表示，這八艘（遭襲）船隻中，六艘是油輪，兩艘是液化天然氣運輸船。"
+    },
+    {
+      "id": "mkt:01a2d713-8838-7772-a662-a05cee9b46f6",
+      "time": "2027-01-02 23:45:10",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Iran's Islamic Revolutionary Guard Corps Navy said six of the eight vessels were oil tankers and two were liquefied gas carriers."
+    },
+    {
+      "id": "5316436",
+      "time": "2027-01-02 23:45:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列特拉維夫密集遭襲 機場或將持續關閉】以色列與美國2日再次發動對伊朗的大規模軍事打擊後，以中部城市特拉維夫密集遭到伊朗導彈襲擊。據以色列媒體當天報道，特拉維夫附近的本－古裡安機場或將持續關閉至6日。（新華社）"
+    },
+    {
+      "id": "5316435",
+      "time": "2027-01-02 23:44:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "德國總理默茨表示：我對中東地區危險的局勢升級深感擔憂。"
+    },
+    {
+      "id": "mkt:01a2d712-92c0-7772-a662-9d6481814181",
+      "time": "2027-01-02 23:44:07",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "German Chancellor Merz: I am deeply concerned about the dangerous escalation in the Middle East."
+    },
+    {
+      "id": "mkt:01a2d712-6cb7-7772-a662-97b9ca960632",
+      "time": "2027-01-02 23:43:58",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iran’s Islamic Revolutionary Guard Corps Navy said it attacked eight vessels in the Gulf and Sea of Oman over the past hour, Tasnim News reported."
+    },
+    {
+      "id": "5316434",
+      "time": "2027-01-02 23:43:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯就吉贊可能存在的危險釋出警報。"
+    },
+    {
+      "id": "5316433",
+      "time": "2027-01-02 23:43:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭革命衛隊海軍稱，過去一小時內，在海灣和阿曼海襲擊了八艘船隻。"
+    },
+    {
+      "id": "5316432",
+      "time": "2027-01-02 23:42:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【白宮稱無伊朗最高領袖新訊息】當地時間1月2日，白宮新聞秘書邁克·沃爾茲在佛羅里達州海湖莊園舉行的新聞釋出會上表示，據他了解，以色列方面已確認，伊朗最高領袖穆傑塔巴·哈梅內伊是最新一輪打擊的目標之一。沃爾茲說，美方目前沒有可進一步確認或公佈的訊息。他表示，核實打擊結果需要時間。（央視新聞）"
+    },
+    {
+      "id": "5316431",
+      "time": "2027-01-02 23:42:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮新聞秘書沃爾茨：合格的總統守護當代人的安全。偉大的總統守護下一代人的安全。我相信下一代人，我的孩子，希望未來還有我的孫輩回望這段歷史時，會認為這是一次極具魄力的行動。"
+    },
+    {
+      "id": "mkt:01a2d710-de02-7772-a662-8d9962318dbf",
+      "time": "2027-01-02 23:42:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "White House press secretary Waltz said Vice President Vance held multiple calls with several foreign leaders."
+    },
+    {
+      "id": "5316430",
+      "time": "2027-01-02 23:42:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：考慮到伊朗的威脅，萬斯不來這裡是明智之舉。"
+    },
+    {
+      "id": "mkt:01a2d710-73f9-7772-a662-86aa7ad45523",
+      "time": "2027-01-02 23:41:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Hill reported that Mike Waltz made his first appearance as press secretary at a news conference at Mar-a-Lago today. Trump introduced him and took no questions."
+    },
+    {
+      "id": "5316428",
+      "time": "2027-01-02 23:41:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：他們（伊朗）執迷於獲取核武器。如果拿不到核武器，就會轉向生物武器。如果拿不到生物武器，就會轉向化學武器。他們願意把這些武器裝在無人機上，願意裝在彈道導彈上，也願意擴大射程。"
+    },
+    {
+      "id": "5316427",
+      "time": "2027-01-02 23:41:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：一座建築可以被轟炸並多次擊中，但技術無法透過空襲炸彈摧毀。"
+    },
+    {
+      "id": "5316426",
+      "time": "2027-01-02 23:40:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "科威特稱，伊朗襲擊造成又有3人受傷。"
+    },
+    {
+      "id": "5316425",
+      "time": "2027-01-02 23:40:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：我們看到這種危險、幾乎完全非理性的行為仍在繼續，儘管總統展現了極大的耐心，一次又一次地給外交機會，但伊朗卻將其浪費了。"
+    },
+    {
+      "id": "5316422",
+      "time": "2027-01-02 23:39:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普未明確伊朗最高領袖生死 伊朗最高領袖生死是個謎】特朗普2日在最新舉行新聞釋出會上，對伊朗最高領袖穆傑塔巴的生死，隻字未提。伊朗當地時間1月2日凌晨，美國和以色列對伊朗發動新一輪軍事行動。伊朗隨後展開報復，打擊美以目標。以色列國防軍發言人稱，伊朗最高領袖穆傑塔巴是襲擊目標之一。有訊息稱穆傑塔巴已死亡。伊斯蘭革命衛隊司令瓦希迪在回答有關美以媒體傳言其與伊朗最高領袖穆傑塔巴·哈梅內伊一同遭到暗殺的問題時表示，“敵人經常發表這種不著邊際的言論，不必理會。”（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d70e-6a69-7772-a662-7a9e857b578f",
+      "time": "2027-01-02 23:39:35",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Mojtaba Khamenei's fate remains unclear as Trump stays silent】Trump did not address whether Iran's Supreme Leader Mojtaba Khamenei was alive or dead at a Jan. 2 news conference. The United States and Israel launched a new military operation against Iran early that day, prompting Iranian strikes on U.S. and Israeli targets. An Israeli military spokesperson said Khamenei was among the targets; reports said he had been killed. Asked about reports that IRGC chief Vahidi was also assassinated alongside Khamenei, Vahidi dismissed them as baseless enemy claims."
+    },
+    {
+      "id": "5316421",
+      "time": "2027-01-02 23:39:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：國務卿魯比奧與盟友接觸，美國的盟友們都很合作。"
+    },
+    {
+      "id": "5316420",
+      "time": "2027-01-02 23:39:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：特朗普與英國和沙烏地阿拉伯（元首）進行了交談。"
+    },
+    {
+      "id": "mkt:01a2d70d-b06b-7772-a662-71b88c738396",
+      "time": "2027-01-02 23:38:47",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "White House Press Secretary Waltz: Vice President Vance and Secretary of State Rubio have both spoken by phone about striking Iran."
+    },
+    {
+      "id": "mkt:01a2d70d-4e61-7772-a662-6dcf6fefc357",
+      "time": "2027-01-02 23:38:22",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Russian Foreign Minister Sergei Lavrov and Iranian Foreign Minister Abbas Araghchi spoke by phone to discuss U.S. and Israeli strikes on Iran, the Iranian Embassy in Russia said, RIA reported."
+    },
+    {
+      "id": "5316418",
+      "time": "2027-01-02 23:37:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮新聞秘書沃爾茨：巴格達、巴林、沙烏地阿拉伯大使館受損，大使館無人員傷亡。"
+    },
+    {
+      "id": "mkt:01a2d70c-c3ca-7772-a662-66397089e130",
+      "time": "2027-01-02 23:37:47",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Former Israeli Prime Minister Netanyahu urged incumbent Prime Minister Eisenkot not to abandon the goal of overthrowing Iran’s rulers."
+    },
+    {
+      "id": "mkt:01a2d70c-895c-7772-a662-5be8c5899d10",
+      "time": "2027-01-02 23:37:32",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "White House press secretary Waltz: U.S. embassies in Bahrain, Iraq and Saudi Arabia damaged; no casualties."
+    },
+    {
+      "id": "5316417",
+      "time": "2027-01-02 23:37:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "內塔尼亞胡敦促艾森科特不要放棄推翻伊朗統治者的計劃。"
+    },
+    {
+      "id": "5316416",
+      "time": "2027-01-02 23:37:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：這場戰爭由美國挑起，但無法以他們希望的方式結束。他們選擇再次攻擊我們，我認為此前所有選項現在都已不在考慮之列。"
+    },
+    {
+      "id": "mkt:01a2d70c-437f-7772-a662-5388b82fb6a8",
+      "time": "2027-01-02 23:37:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "White House press secretary Waltz: CIA Director Ratcliffe will travel to Capitol Hill this week to meet with relevant committees."
+    },
+    {
+      "id": "5316414",
+      "time": "2027-01-02 23:37:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列前總理內塔尼亞胡在伊朗襲擊後發表宣告，表達總理對艾森科特的支援。"
+    },
+    {
+      "id": "5316413",
+      "time": "2027-01-02 23:36:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：美國國家情報總監克萊頓、中情局局長拉特克利夫本週將前往國會山，與相關委員會會面。"
+    },
+    {
+      "id": "5316412",
+      "time": "2027-01-02 23:36:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗布什爾再次遭到導彈襲擊，未造成人員傷亡。"
+    },
+    {
+      "id": "5316411",
+      "time": "2027-01-02 23:36:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特方面正在評估拉斯塔努拉煉油廠遇襲造成的損失。"
+    },
+    {
+      "id": "mkt:01a2d70b-2f19-7772-a662-4931038bb924",
+      "time": "2027-01-02 23:36:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Former Israeli Prime Minister Netanyahu said he supported incumbent Prime Minister Eisenkot after Israel's strikes on Iran, according to a statement."
+    },
+    {
+      "id": "5316410",
+      "time": "2027-01-02 23:35:56",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【日本多地遭遇強降雪 百餘架次航班被取消】受強冷空氣影響，日本多地2日出現強降雪等惡劣天氣，部分地區降雪量創歷史紀錄，多地交通受到影響，並出現人員傷亡。 據日本廣播協會2日晚間報道，日本航空公司和全日空航空公司當天有超過130架次航班被取消。  （新華社）"
+    },
+    {
+      "id": "mkt:01a2d709-b874-7772-a662-4639ae6f4c06",
+      "time": "2027-01-02 23:34:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "French President Macron has ordered an air-defense frigate to the Cyprus region to help protect Cyprus and Europe."
+    },
+    {
+      "id": "mkt:01a2d709-3e77-7772-a662-38cde034a40c",
+      "time": "2027-01-02 23:33:56",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "White House press secretary Waltz: Israel has confirmed that Iran’s Supreme Leader Mojtaba is a target for strikes; there is no information that can currently be confirmed."
+    },
+    {
+      "id": "5316409",
+      "time": "2027-01-02 23:33:53",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨就伊朗最高領袖生死問題：目前沒有任何訊息可以證實。"
+    },
+    {
+      "id": "5316408",
+      "time": "2027-01-02 23:33:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨就伊朗最高領袖問題：以色列已確認將其列為打擊目標。"
+    },
+    {
+      "id": "5316406",
+      "time": "2027-01-02 23:33:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：首先，他（最高領袖）並未被清除。其次，我認為全世界現在都已明白，伊朗並不依賴個人。伊朗有一套制度。"
+    },
+    {
+      "id": "5316403",
+      "time": "2027-01-02 23:32:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "記者：美國預計這次行動將持續多久？\n\n白宮新聞秘書沃爾茨：需要多久就持續多久。"
+    },
+    {
+      "id": "5316402",
+      "time": "2027-01-02 23:32:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普在離開前將新任新聞秘書沃爾茨叫上講臺，自己未回答任何提問。"
+    },
+    {
+      "id": "mkt:01a2d707-2950-7772-a662-33fe15d48e10",
+      "time": "2027-01-02 23:31:40",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact mixed",
+        "XAUUSD"
+      ],
+      "text": "White House press secretary Waltz: No U.S. casualties reported so far after Iran’s attack."
+    },
+    {
+      "id": "5316400",
+      "time": "2027-01-02 23:31:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮新聞秘書沃爾茨：伊朗襲擊後，目前暫無美國人員傷亡。"
+    },
+    {
+      "id": "5316399",
+      "time": "2027-01-02 23:31:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普和魯比奧離開關於伊朗的新聞釋出會。"
+    },
+    {
+      "id": "mkt:01a2d706-7519-7772-a662-2ea0a1711bae",
+      "time": "2027-01-02 23:30:53",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "CIA Director Ratcliffe: Iran continues to extend the range of its missiles and drones to target more countries."
+    },
+    {
+      "id": "5316398",
+      "time": "2027-01-02 23:30:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美中情局局長稱伊朗加快研製化學武器彈頭】當地時間1月2日，美國中央情報局局長拉特克利夫在佛羅里達州海湖莊園舉行的新聞釋出會上稱，過去兩個月，伊朗加快研發化學武器彈頭。（央視新聞）"
+    },
+    {
+      "id": "5316397",
+      "time": "2027-01-02 23:30:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "法國總統馬克龍：防空護衛艦將有助於保護塞普勒斯和歐洲。"
+    },
+    {
+      "id": "5316396",
+      "time": "2027-01-02 23:30:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "法國總統馬克龍：已下令防空護衛艦前往塞普勒斯附近海域。"
+    },
+    {
+      "id": "5316395",
+      "time": "2027-01-02 23:30:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：我本人尚未與最高領袖接觸，但我確信他一切安好，你們很快就會看到。"
+    },
+    {
+      "id": "5316394",
+      "time": "2027-01-02 23:29:36",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【美國國務院向中東美國公民釋出安全警報】美國國務院週六敦促中東地區的美國人保持高度警惕。此前，美國、以色列與伊朗之間的敵對行動恢復。國務院在X平臺釋出的警報中提到，伊朗支援的胡塞武裝發動襲擊的威脅上升，以及伊朗試圖針對該地區美國政府官員和設施。"
+    },
+    {
+      "id": "5316393",
+      "time": "2027-01-02 23:29:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【多方譴責美以打擊伊朗 呼籲尋求外交解決方案 】國際社會多方2日譴責美國和以色列對伊朗再次發動大規模軍事打擊，並對中東局勢升級表達擔憂，呼籲各方保持克制、尋求外交解決方案。（新華社）"
+    },
+    {
+      "id": "5316392",
+      "time": "2027-01-02 23:28:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：伊朗一旦獲得資金，不會把錢花在醫院、社會專案或芭蕾課上。他們把錢花在哪裡？資助哈馬斯、資助真主黨、試圖製造化學武器、試圖暗殺他人。"
+    },
+    {
+      "id": "mkt:01a2d704-3eda-7772-a662-255437ab7d5e",
+      "time": "2027-01-02 23:28:29",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CIA Director Ratcliffe: Iran should not mistake good-faith diplomatic efforts for weakness."
+    },
+    {
+      "id": "5316391",
+      "time": "2027-01-02 23:28:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美軍稱首階段攻擊旨在奪制空權】美軍參謀長聯席會議主席丹·凱恩在海湖莊園舉行的記者會上表示，美軍出動B-1轟炸機，打擊伊朗多處地下軍事設施的入口和地對地導彈陣地，在行動中使用了重約2000磅（約907公斤）、採用GPS輔助制導的GBU-31聯合直接攻擊彈藥（JDAM）。此外，美軍F-16戰機投放防區外導彈，MQ-9“死神”無人機參與攻擊，美國中央司令部攻擊無人機還首次與F-35戰機、“戰斧”導彈協同投入戰鬥。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d703-fb56-7772-a662-1e3badf18f4f",
+      "time": "2027-01-02 23:28:11",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "CIA Director Ratcliffe: Iran was never genuinely engaged in negotiations, using the talks only to buy time to build deterrence."
+    },
+    {
+      "id": "mkt:01a2d703-415f-7772-a662-106a3cb68767",
+      "time": "2027-01-02 23:27:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "CIA Director Ratcliffe: Iran has a long history of dragging out negotiations."
+    },
+    {
+      "id": "5316390",
+      "time": "2027-01-02 23:27:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊表示，他相信最高領袖“狀況良好”。"
+    },
+    {
+      "id": "mkt:01a2d703-0a32-7772-a662-08e9b56096cd",
+      "time": "2027-01-02 23:27:10",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CIA Director Ratcliffe: Intelligence shows Iran deliberately misled negotiators to buy time."
+    },
+    {
+      "id": "mkt:01a2d702-4368-7772-a662-03beebd9fe0c",
+      "time": "2027-01-02 23:26:18",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Hegseth says U.S. used 'mother of all bombs' to strike IRGC Navy headquarters】U.S. forces dropped a 'mother of all bombs' on the Islamic Revolutionary Guard Corps Navy headquarters on Iran's Farsi Island the previous night, Defense Secretary Hegseth said on Jan. 2. MQ-9 drones then struck Iranian missile launchers and IRGC Navy personnel operating them. The United States will continue joint operations with Israel until what it calls the threats are eliminated, Hegseth said, adding that the window for talks with Iran had closed and Washington would end the war on its own terms."
+    },
+    {
+      "id": "5316388",
+      "time": "2027-01-02 23:26:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美軍稱已打擊伊朗1000多個目標】美軍參謀長聯席會議主席凱恩2日稱，美軍在此次針對伊朗的軍事行動中使用近1000枚彈藥打擊伊朗1000多個目標。（新華社）"
+    },
+    {
+      "id": "5316385",
+      "time": "2027-01-02 23:25:58",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "受打擊影響，德黑蘭證券交易所取消週六交易。"
+    },
+    {
+      "id": "5316384",
+      "time": "2027-01-02 23:25:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央情報局局長拉特克利夫：伊朗人不該把美國真誠的外交努力誤認為軟弱。他們現在正被迫為這一誤判付出代價。"
+    },
+    {
+      "id": "5316382",
+      "time": "2027-01-02 23:23:59",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國中央情報局局長約翰·拉特克利夫：過去兩個月，伊朗一直在加速研發裝填化學武器的彈頭。這類彈頭含有致命的卡芬太尼（deadly carfentanil），據稱其目標是美軍以及該地區的平民。"
+    },
+    {
+      "id": "mkt:01a2d6ff-3a30-7772-a661-fbf4cdbbc576",
+      "time": "2027-01-02 23:23:00",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Sirens sounded in Tel Aviv and 119 other locations in the occupied territories, market reports said."
+    },
+    {
+      "id": "mkt:01a2d6fe-fe52-7772-a661-f3466ae7c33c",
+      "time": "2027-01-02 23:22:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "A magnitude 3.0 earthquake struck Chongzhou, Chengdu, Sichuan, at 11:13 p.m. on Jan. 2, at a depth of 11 km, cenc said."
+    },
+    {
+      "id": "mkt:01a2d6fe-b4be-7772-a661-edbbd3169af2",
+      "time": "2027-01-02 23:22:26",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【U.S. military’s opening move against Iran was space and cyber attacks, Caine says】The U.S. military’s opening move in its operation against Iran was to launch space and cyber attacks that disrupted Iranian communications, port operations and defense industry facilities, Joint Chiefs Chairman Caine said on the 2nd."
+    },
+    {
+      "id": "5316381",
+      "time": "2027-01-02 23:22:22",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列特拉維夫及被佔領土上其他119個地點響起警報。"
+    },
+    {
+      "id": "5316377",
+      "time": "2027-01-02 23:21:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央情報局局長拉特克利夫：美國情報顯示，伊朗正加大獲取核武器的力度，並尋求重建其核計劃以及一年半前遭美國打擊損毀的核設施。"
+    },
+    {
+      "id": "5316376",
+      "time": "2027-01-02 23:21:21",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美軍稱對伊朗軍事行動“第一槍”是發動太空和網路攻擊】美軍參謀長聯席會議主席凱恩2日稱，美軍此次對伊朗軍事行動的“第一槍”，是發動太空和網路攻擊，干擾了伊朗通訊、港口作業和國防工業設施。（新華社）"
+    },
+    {
+      "id": "5316375",
+      "time": "2027-01-02 23:20:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央情報局局長拉特克利夫：伊朗領導層決心重建核武器設施。"
+    },
+    {
+      "id": "mkt:01a2d6fc-e8b9-7772-a661-e7daaa86b022",
+      "time": "2027-01-02 23:20:28",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "CIA Director Ratcliffe: Iran’s leadership intends to rebuild its nuclear weapons facilities."
+    },
+    {
+      "id": "5316374",
+      "time": "2027-01-02 23:20:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央情報局局長拉特克利夫：我們的情報顯示伊朗正在繼續研發核武器。"
+    },
+    {
+      "id": "5316372",
+      "time": "2027-01-02 23:20:01",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【霍爾木茲海峽石油運輸或接近停滯，卡達暫停油氣裝載】援引全球貿易情報公司Kpler的資料，在美國和以色列再次對伊朗發動打擊後，經霍爾木茲海峽的石油運輸似乎已基本停止。Kpler政策與地緣政治風險主管米歇爾·布魯哈德週六表示，在等待最新航運資料確認之前，石油流量“可能接近於零”。伊朗革命衛隊威脅波斯灣和阿曼灣的油輪及碼頭，促使卡達暫停石油和天然氣裝載作業。"
+    },
+    {
+      "id": "mkt:01a2d6fc-57e9-7772-a661-defb52657a4c",
+      "time": "2027-01-02 23:19:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Brent"
+      ],
+      "text": "CIA Director Ratcliffe: U.S. intelligence indicates Iran is still pursuing nuclear weapons."
+    },
+    {
+      "id": "5316371",
+      "time": "2027-01-02 23:19:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：總統特朗普提出了談判。但根本無法與這些瘋子談判。"
+    },
+    {
+      "id": "mkt:01a2d6fb-a2a9-7772-a661-d51c58ddc898",
+      "time": "2027-01-02 23:19:04",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Chairman of the Joint Chiefs of Staff Caine: U.S. European Command, Space Command, Africa Command and Transportation Command all participated in attacks on Iran."
+    },
+    {
+      "id": "5316370",
+      "time": "2027-01-02 23:18:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美防長稱已使用“炸彈之母”打擊伊朗革命衛隊海軍總部】當地時間1月2日，美國國防部長赫格塞思在佛羅里達州海湖莊園舉行的新聞釋出會上表示，美軍前一晚向伊朗法爾西島上的一處伊斯蘭革命衛隊海軍總部投下了一枚“炸彈之母”。爆炸後，美軍出動MQ-9無人機打擊伊朗導彈發射裝置及操作這些裝置的伊朗伊斯蘭革命衛隊海軍人員。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d6fb-2703-7772-a661-cda1e654abdf",
+      "time": "2027-01-02 23:18:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Chairman of the Joint Chiefs Caine said one-way attack drones had been integrated with advanced capabilities for the first time, including F-35 fighters and Tomahawk missiles."
+    },
+    {
+      "id": "5316367",
+      "time": "2027-01-02 23:17:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央情報局局長拉特克利夫：沒有其他情報機構比中情局更深入瞭解伊朗，中情局對伊朗對美國構成的威脅有著非常清醒的認識，因為我們的情報同樣清晰。"
+    },
+    {
+      "id": "mkt:01a2d6fa-7898-7772-a661-c6a120c2ebfa",
+      "time": "2027-01-02 23:17:48",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Market sources: Iran has launched a new round of missile strikes against Israel."
+    },
+    {
+      "id": "5316365",
+      "time": "2027-01-02 23:15:55",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗向以色列發射新一輪導彈。"
+    },
+    {
+      "id": "mkt:01a2d6f7-b7a2-7772-a661-bb8447e5de48",
+      "time": "2027-01-02 23:14:48",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Joint Chiefs Chairman Caine: The U.S. military is taking action against Iran’s ability to produce nuclear, chemical and biological weapons."
+    },
+    {
+      "id": "mkt:01a2d6f7-94e2-7772-a661-b0a0aaa39a3f",
+      "time": "2027-01-02 23:14:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Joint Chiefs Chairman Caine: We continue to monitor the global situation after Iran’s attacks."
+    },
+    {
+      "id": "5316364",
+      "time": "2027-01-02 23:14:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：在伊朗襲擊後繼續監測全球局勢。"
+    },
+    {
+      "id": "mkt:01a2d6f7-7793-7772-a661-a9b3e6d8bcdf",
+      "time": "2027-01-02 23:14:31",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Joint Chiefs Chairman Caine: CENTCOM continues strikes on Iran."
+    },
+    {
+      "id": "5316363",
+      "time": "2027-01-02 23:14:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國軍方的目標是摧毀伊朗製造核武器、化學武器和生物武器的能力。"
+    },
+    {
+      "id": "5316362",
+      "time": "2027-01-02 23:14:18",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美軍向伊朗投下鑽地彈】美國國防部長赫格塞思在佛羅里達州海湖莊園的記者會上稱，美方將“按照自己的條件”結束對伊朗的戰爭。他稱，美國“比以往任何時候都更強”，伊朗則“比以往任何時候都更弱”，“所有籌碼都在我們手裡”。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d6f6-fa48-7772-a661-a688234989c7",
+      "time": "2027-01-02 23:13:59",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Market news: CENTCOM launched long-range HIMARS rockets at Iranian air defense systems and sensors."
+    },
+    {
+      "id": "5316360",
+      "time": "2027-01-02 23:13:55",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國中央司令部繼續攻擊伊朗。"
+    },
+    {
+      "id": "mkt:01a2d6f6-421c-7772-a661-9a5fb7179a1b",
+      "time": "2027-01-02 23:13:12",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Joint Chiefs Chairman Caine: The plan involved more than 350 missions and sorties, strikes on over 1,000 targets and the use of nearly 1,000 munitions."
+    },
+    {
+      "id": "5316359",
+      "time": "2027-01-02 23:13:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美軍在第一輪攻擊中使用了近1000發彈藥。"
+    },
+    {
+      "id": "5316358",
+      "time": "2027-01-02 23:12:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國在伊朗打擊了1000多個目標。"
+    },
+    {
+      "id": "mkt:01a2d6f6-078f-7772-a661-9214658f0a46",
+      "time": "2027-01-02 23:12:57",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "U.S. Chairman of the Joint Chiefs of Staff Caine: The United States has struck more than 1,000 targets in Iran."
+    },
+    {
+      "id": "5316356",
+      "time": "2027-01-02 23:12:39",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【外交部：提醒在中東地區有關國家中國公民加強安全防範】當地時間1月2日，美國和以色列再次發動對伊朗大規模軍事打擊，伊朗予以反擊，中東地區有關國家安全形勢複雜嚴峻。外交部領事司提醒在相關地區中國公民加強自身安全防範，儘量減少非必要外出，避免前往軍事設施、港口等敏感區域。如遇緊急情況，請及時報警並聯系中國駐當地使領館尋求協助。"
+    },
+    {
+      "id": "5316355",
+      "time": "2027-01-02 23:12:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：第二波打擊包括使用遠端導彈打擊伊朗各地的目標。"
+    },
+    {
+      "id": "mkt:01a2d6f5-282e-7772-a661-8a40708c3946",
+      "time": "2027-01-02 23:12:00",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Joint Chiefs Chairman Caine: The second round of strikes included long-range missile attacks on targets inside Iran."
+    },
+    {
+      "id": "5316354",
+      "time": "2027-01-02 23:11:57",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：MQ-9飛機仍停留在伊朗上空。"
+    },
+    {
+      "id": "mkt:01a2d6f4-dcaf-7772-a661-83f0a1ea9bdd",
+      "time": "2027-01-02 23:11:41",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Chairman of the Joint Chiefs of Staff Caine: U.S. drones are still over Iran."
+    },
+    {
+      "id": "mkt:01a2d6f4-bf11-7772-a661-7f0a120eae34",
+      "time": "2027-01-02 23:11:33",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Joint Chiefs of Staff Chairman Caine: U.S. Air Force aircraft struck multiple targets in Iran."
+    },
+    {
+      "id": "mkt:01a2d6f4-aacc-7772-a661-7645fdabb2a4",
+      "time": "2027-01-02 23:11:27",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "U.S. Joint Chiefs Chairman Caine said bombs struck entrances to Iranian underground facilities and surface-to-surface missile sites."
+    },
+    {
+      "id": "5316353",
+      "time": "2027-01-02 23:11:27",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國無人機目前仍在伊朗上空。"
+    },
+    {
+      "id": "mkt:01a2d6f4-7b9f-7772-a661-693372ec004c",
+      "time": "2027-01-02 23:11:15",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Chairman of the Joint Chiefs of Staff Caine: B-1 bombers struck multiple underground facilities in Iran."
+    },
+    {
+      "id": "5316352",
+      "time": "2027-01-02 23:11:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國空軍戰機打擊了多個伊朗目標。"
+    },
+    {
+      "id": "mkt:01a2d6f4-5fcc-7772-a661-606f325a61c8",
+      "time": "2027-01-02 23:11:08",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "U.S. Joint Chiefs Chairman Caine: Space and cyber operations are already underway."
+    },
+    {
+      "id": "5316351",
+      "time": "2027-01-02 23:11:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：炸彈襲擊了伊朗地下設施的入口和地對地導彈發射場。"
+    },
+    {
+      "id": "mkt:01a2d6f4-2535-7772-a661-5e24c2884d20",
+      "time": "2027-01-02 23:10:54",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. Joint Chiefs Chairman Caine: Iran’s air defense systems are targets of strikes."
+    },
+    {
+      "id": "5316350",
+      "time": "2027-01-02 23:10:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：伊朗防空系統成為打擊目標。"
+    },
+    {
+      "id": "mkt:01a2d6f3-f58e-7772-a661-500790335bd2",
+      "time": "2027-01-02 23:10:41",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Joint Chiefs Chairman Caine: The U.S. is “still in the early stages” of its fight with Iran."
+    },
+    {
+      "id": "5316349",
+      "time": "2027-01-02 23:10:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：B1轟炸機襲擊了伊朗多處地下設施。"
+    },
+    {
+      "id": "5316348",
+      "time": "2027-01-02 23:10:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：太空和網路攻擊已啟動行動。"
+    },
+    {
+      "id": "mkt:01a2d6f3-9607-7772-a661-4b282c587ba4",
+      "time": "2027-01-02 23:10:16",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Joint Chiefs Chairman Caine: The opening phase of the new round of operations focused on defense infrastructure and degrading Iran’s ability to retaliate."
+    },
+    {
+      "id": "5316347",
+      "time": "2027-01-02 23:09:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：新行動的開場階段聚焦於防禦基礎設施，削弱伊朗的反擊能力。"
+    },
+    {
+      "id": "5316346",
+      "time": "2027-01-02 23:09:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：伊朗打擊的開場序列集中在核和常規國防工業基地目標。"
+    },
+    {
+      "id": "mkt:01a2d6f3-11b8-7772-a661-40837b585ffb",
+      "time": "2027-01-02 23:09:43",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Joint Chiefs Chairman Caine: The opening phase of strikes on Iran focused on nuclear facilities and conventional defense-industrial sites."
+    },
+    {
+      "id": "5316345",
+      "time": "2027-01-02 23:09:30",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國太空和網路攻擊擾亂了伊朗的通訊。"
+    },
+    {
+      "id": "5316344",
+      "time": "2027-01-02 23:09:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美國空襲的重點在於（摧毀）伊朗的報復能力。"
+    },
+    {
+      "id": "5316343",
+      "time": "2027-01-02 23:08:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參謀長聯席會議主席凱恩：美以聯合行動於美東時間昨晚6點開始。"
+    },
+    {
+      "id": "5316342",
+      "time": "2027-01-02 23:08:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思談伊朗：革命衛隊的經濟和軍事戰爭機器將被癱瘓。拭目以待。"
+    },
+    {
+      "id": "mkt:01a2d6f1-da56-7772-a661-3c7d99cb31fc",
+      "time": "2027-01-02 23:08:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Hegseth called Democratic leaders “disgraceful,” saying they had “undermined” U.S. combat forces."
+    },
+    {
+      "id": "5316341",
+      "time": "2027-01-02 23:08:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思談伊朗：他們碰不了我們的武器。"
+    },
+    {
+      "id": "5316337",
+      "time": "2027-01-02 23:07:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐洲理事會主席科斯塔：繼續透過外交途徑解決伊朗核計劃問題。"
+    },
+    {
+      "id": "5316336",
+      "time": "2027-01-02 23:07:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：我們知道伊朗會反擊。"
+    },
+    {
+      "id": "5316335",
+      "time": "2027-01-02 23:07:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐洲理事會主席科斯塔：暴力迴圈必須結束，呼籲保持克制。"
+    },
+    {
+      "id": "5316334",
+      "time": "2027-01-02 23:07:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐洲理事會主席科斯塔：與中東各地所有夥伴站在一起。"
+    },
+    {
+      "id": "5316333",
+      "time": "2027-01-02 23:06:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：我們在伊朗戰爭中才剛剛開啟這一篇章，“而且我們掌控著時間”。"
+    },
+    {
+      "id": "5316332",
+      "time": "2027-01-02 23:06:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：我們將按照自己的條件結束這場戰爭，我們掌握著所有籌碼。"
+    },
+    {
+      "id": "5316328",
+      "time": "2027-01-02 23:06:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：如果伊朗做出錯誤選擇，伊朗革命衛隊的經濟將遭受數十年的重創。"
+    },
+    {
+      "id": "5316327",
+      "time": "2027-01-02 23:05:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗學生通訊社：伊朗納坦茲核設施未檢測到汙染。"
+    },
+    {
+      "id": "5316326",
+      "time": "2027-01-02 23:05:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：伊朗革命衛隊破壞了談判。"
+    },
+    {
+      "id": "5316325",
+      "time": "2027-01-02 23:05:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：美國的目標是摧毀伊朗的戰爭基礎設施。"
+    },
+    {
+      "id": "5316324",
+      "time": "2027-01-02 23:04:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：削弱並擊敗伊朗革命衛隊的作戰能力。"
+    },
+    {
+      "id": "5316323",
+      "time": "2027-01-02 23:04:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：美國的目標是加劇伊朗革命衛隊在經濟上的孤立。"
+    },
+    {
+      "id": "5316322",
+      "time": "2027-01-02 23:04:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱對美軍駐科威特和阿聯酋基地發動襲擊】伊朗軍隊當地時間2日釋出宣告稱，數小時前，在“黎明”行動第四階段，伊朗軍隊出動自殺式無人機，對美軍駐科威特烏代裡基地的雷達系統、通訊和衛星天線以及衛星通訊控制中心發動襲擊。（央視新聞）"
+    },
+    {
+      "id": "5316321",
+      "time": "2027-01-02 23:04:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：削弱並擊敗伊朗伊斯蘭革命衛隊的戰爭製造能力。"
+    },
+    {
+      "id": "5316320",
+      "time": "2027-01-02 23:03:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：美國和以色列的軍事目標是一致的。"
+    },
+    {
+      "id": "5316319",
+      "time": "2027-01-02 23:03:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：美國的目標是削弱伊朗的大規模殺傷性武器計劃。"
+    },
+    {
+      "id": "5316318",
+      "time": "2027-01-02 23:03:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：與伊朗談判篇章已結束。"
+    },
+    {
+      "id": "5316317",
+      "time": "2027-01-02 23:03:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：我們現在用炸彈進行談判。"
+    },
+    {
+      "id": "5316316",
+      "time": "2027-01-02 23:03:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特國防部稱，東部海岸的塔納吉布天然氣廠遭到伊朗襲擊。"
+    },
+    {
+      "id": "5316315",
+      "time": "2027-01-02 23:02:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊外長：伊朗有權動用一切可用手段行使自衛權】伊朗外交部長阿拉格齊當地時間2日表示，就在本地區努力開啟對話與合作新篇章之際，伊朗第三次遭到以色列和美國無端且毫無正當理由的侵略。根據《聯合國憲章》第五十一條，伊朗有權動用一切可用手段行使自衛權。（央視新聞）"
+    },
+    {
+      "id": "5316312",
+      "time": "2027-01-02 23:01:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：在世界歷史上，沒有任何國家或政權在資助恐怖主義、死亡和殺戮方面花費的資金超過伊朗政權。"
+    },
+    {
+      "id": "5316311",
+      "time": "2027-01-02 23:01:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【海事機構警告中東地區涉海基礎設施或遭打擊】英國海上貿易行動辦公室2日更新航行安全通告說，當前中東局勢升級已使地區海上安全形勢發生重大變化，霍爾木茲海峽及其進出航道可能出現進一步軍事行動，中東地區涉海基礎設施也可能遭到打擊。（央視新聞）"
+    },
+    {
+      "id": "5316310",
+      "time": "2027-01-02 23:01:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：我們將透過取得勝利來結束這場戰爭。"
+    },
+    {
+      "id": "5316309",
+      "time": "2027-01-02 23:00:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：此次打擊動用的空中和海上力量是去年伊朗戰爭開始時的兩倍。"
+    },
+    {
+      "id": "5316308",
+      "time": "2027-01-02 23:00:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：美國瞄準了伊朗導彈發射裝置。"
+    },
+    {
+      "id": "5316307",
+      "time": "2027-01-02 23:00:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：昨晚我們在法爾西島投放了“炸彈之母”（MOAB）。"
+    },
+    {
+      "id": "5316306",
+      "time": "2027-01-02 22:59:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：伊朗遭受了無端、不合理的侵略。"
+    },
+    {
+      "id": "5316305",
+      "time": "2027-01-02 22:59:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：美國在法爾西島投下炸彈，打擊伊朗伊斯蘭革命衛隊海軍總部。"
+    },
+    {
+      "id": "5316304",
+      "time": "2027-01-02 22:59:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗德黑蘭西部一家卡車工廠遭襲，造成25人死亡。"
+    },
+    {
+      "id": "5316303",
+      "time": "2027-01-02 22:59:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：總統特朗普不會允許我們繼續犯下歷屆政府犯過的錯誤，任由這些事態持續擴大、蔓延並變得更加危險。"
+    },
+    {
+      "id": "5316302",
+      "time": "2027-01-02 22:58:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：伊朗一旦獲得資金，不會把錢花在醫院、社會專案或芭蕾課上，而是用來試圖暗殺他人。"
+    },
+    {
+      "id": "5316301",
+      "time": "2027-01-02 22:58:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧談伊朗問題：現在是“完成這項工作”的時候了。"
+    },
+    {
+      "id": "5316300",
+      "time": "2027-01-02 22:57:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "【華盛頓推進對伊打擊，魯比奧明確區分伊朗民眾與政權】美國國務卿魯比奧在華盛頓推進對伊朗軍事行動之際，將伊朗人民與其統治者作了明確區分。魯比奧表示，今天談到伊朗時，並不是在說伊朗人民，伊朗人民是偉大的民族，繼承著古老、寶貴而豐富的文化。"
+    },
+    {
+      "id": "5316299",
+      "time": "2027-01-02 22:57:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧談伊朗：這些人襲擊商船，這種情況並不多見。例如，自二戰以來我們還沒見過這種情況，當時納粹曾試圖在大西洋擊沉船隻。這些人經常以全球航運為目標。"
+    },
+    {
+      "id": "5316298",
+      "time": "2027-01-02 22:56:32",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【特朗普稱伊朗曾策劃暗殺美國政府官員】當地時間1月2日，美國總統特朗普在佛羅里達州海湖莊園舉行新聞釋出會，介紹對伊朗軍事打擊的有關情況。特朗普援引情報稱，伊朗曾策劃暗殺美國政府官員，並將暗殺美國總統列為主要目標之一。特朗普稱，伊朗方面曾追蹤包括國會議員在內的美國高階官員的日常行蹤。他還稱，北約峰會和七國集團峰會也曾被列為目標。特朗普在釋出會上稱，美方“正在贏得戰爭”，並批評美國政府內部主張結束軍事行動的聲音。伊朗伊斯蘭革命衛隊2日發表宣告，駁斥美方聲稱伊朗試圖製造核武器的說法，並稱美國總統編造伊朗製造化學武器、策劃暗殺美國知名人士等謊言。（央視新聞）"
+    },
+    {
+      "id": "5316297",
+      "time": "2027-01-02 22:55:46",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗向科威特和阿聯酋的美軍基地發射了導彈和無人機。"
+    },
+    {
+      "id": "5316293",
+      "time": "2027-01-02 22:54:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：伊朗拒絕外交途徑。"
+    },
+    {
+      "id": "5316292",
+      "time": "2027-01-02 22:54:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧表示，特朗普已給予伊朗一切外交機會。"
+    },
+    {
+      "id": "5316291",
+      "time": "2027-01-02 22:53:32",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普關於伊朗問題的最新表態一覽】\n1. 昨晚對伊打擊規模遠超“史詩狂怒”行動的打擊，已對伊朗造成嚴重且不可逆的破壞，使後續行動更易展開。\n2. 打擊旨在摧毀伊朗政權的威脅，動用了飛機、導彈、無人機及太空和海軍資產，嚴重破壞伊朗武器庫存和軍工基礎。\n3. 伊朗目前戰鬥能力遠低於一年前，將會投降。\n4. 已對伊朗實施歷史上最強有力的海陸封鎖，經濟壓力將持續很長時間。\n5. 伊朗比任何人都更執著於追求核武器，此前同意不發展核武器是撒謊，一直欺騙美國；嘗試過外交途徑，但耐心已耗盡。\n6. 伊朗化學和生物武器庫是“不為世界所知的新威脅”，解密檔案顯示伊朗致命圖謀“前所未有地增加”。\n7. 指責伊朗縱容胡塞武裝襲擊航運通道、支援對以色列的襲擊，對鄰國的攻擊不可接受。\n8. 聲稱伊朗曾策劃用化學品、簡易爆炸裝置和無人機對他本人發動襲擊，積極尋求暗殺美國官員，還陰謀針對北約和七國集團峰會，。\n9. 指責民主黨人要求向伊朗政權“投降”，稱他們是伊朗的“最佳武器”，並“打擊”了美軍士氣。\n10. 稱伊朗47年來一直是“頭號恐怖主義國家支持者”，而美國47年來一直是伊朗的“頭號目標”。\n11. 批評奧巴馬在伊朗問題上“退縮了”，還給了德黑蘭“數十億美元現金”；稱現在的行動本應由歷任美國總統完成。\n12. 稱其他總統都害怕伊朗；若民主黨人與他團結一致，戰爭將“在一週內”結束。\n13. 國會相關委員會將聽取有關伊朗的簡報，一些議員已聽取簡報。\n14. 稱美國在為勝利而戰，就像在委內瑞拉一樣；還稱“我們擁有委內瑞拉，我們擁有格陵蘭”。\n15. 稱伊朗反擊力度不及之前的一半。\n16. 誓言美國“絕不會”讓伊朗擁有核武器，稱伊朗一旦獲得核武器“將在24小時內使用”。\n17. 稱伊朗已研發出能夠打到歐洲的遠端導彈。美國將解密更多有關伊朗化學、核及生物武器的檔案。\n18. 稱對伊朗的打擊“是為了保護美國”，並非出於政治算計。\n19. 空襲是與以色列的聯合行動，與以色列總理艾森科特密切協調。\n20.將繼續戰鬥，直到取得“徹底勝利”。"
+    },
+    {
+      "id": "5316290",
+      "time": "2027-01-02 22:51:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普稱不會放棄戰爭】美國總統特朗普在海湖莊園舉行的記者會上稱“美國正在贏得戰爭”，並表示，儘管民主黨人反對繼續對伊朗採取軍事行動，他“仍將繼續這場戰爭”。民主黨將於1月3日掌控國會參眾兩院多數席位。特朗普在談及民主黨人的反對時說：“我們不會放棄任何一場戰爭。”他還批評美國政府內部主張結束軍事行動的聲音。（CCTV國際時訊）"
+    },
+    {
+      "id": "5316289",
+      "time": "2027-01-02 22:50:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特國防部稱，拉斯坦努拉煉油廠遭到伊朗襲擊。"
+    },
+    {
+      "id": "5316288",
+      "time": "2027-01-02 22:48:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：勝利就是伊朗永遠不會擁有核武器。"
+    },
+    {
+      "id": "5316287",
+      "time": "2027-01-02 22:47:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們將繼續戰鬥，直到取得“徹底勝利”。"
+    },
+    {
+      "id": "5316286",
+      "time": "2027-01-02 22:47:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：美軍將繼續行動，直到摧毀伊朗的戰爭機器。"
+    },
+    {
+      "id": "5316285",
+      "time": "2027-01-02 22:47:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋稱探測到針對該國的導彈襲擊。"
+    },
+    {
+      "id": "5316284",
+      "time": "2027-01-02 22:46:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：空襲是與以色列的聯合行動。"
+    },
+    {
+      "id": "5316283",
+      "time": "2027-01-02 22:46:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：與以色列總理艾森科特密切協調。"
+    },
+    {
+      "id": "5316282",
+      "time": "2027-01-02 22:46:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：這是第三次，就在該地區正試圖開啟對話與合作的新篇章之際，伊朗再次遭到以色列和美國無端且毫無正當理由的侵略。 根據《聯合國憲章》第五十一條，伊朗有權採取自衛行動，動用我們所能動用的一切手段。"
+    },
+    {
+      "id": "5316281",
+      "time": "2027-01-02 22:46:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴林釋出解除警報通知。"
+    },
+    {
+      "id": "5316280",
+      "time": "2027-01-02 22:45:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談伊朗：我們不會離開。"
+    },
+    {
+      "id": "5316279",
+      "time": "2027-01-02 22:45:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：美國將解密更多有關伊朗化學、核及生物武器的檔案。"
+    },
+    {
+      "id": "5316278",
+      "time": "2027-01-02 22:44:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普對民主黨人說，他們是伊朗的“最佳武器”，並“打擊”了美軍計程車氣。"
+    },
+    {
+      "id": "5316277",
+      "time": "2027-01-02 22:44:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普誓言，美國“絕不會”讓伊朗擁有核武器。"
+    },
+    {
+      "id": "5316276",
+      "time": "2027-01-02 22:43:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：伊朗一旦獲得核武器，“將在24小時內使用”。"
+    },
+    {
+      "id": "5316275",
+      "time": "2027-01-02 22:43:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：伊朗已研發出能夠打到歐洲的遠端導彈。"
+    },
+    {
+      "id": "5316274",
+      "time": "2027-01-02 22:43:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普指責民主黨人要求向伊朗政權“投降”，而與此同時美軍正在交戰。"
+    },
+    {
+      "id": "5316273",
+      "time": "2027-01-02 22:42:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，對伊朗的打擊“是為了保護美國”，並非出於政治算計。"
+    },
+    {
+      "id": "5316272",
+      "time": "2027-01-02 22:41:31",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普稱伊朗反擊力度不及之前一半】美國總統特朗普正在海湖莊園就美以再襲伊朗舉行記者會。特朗普稱，伊朗的反擊力度還不到之前的一半。他還指控伊朗密謀刺殺他本人及其他高官，指控伊朗“快速研發化學武器”。（CCTV國際時訊）"
+    },
+    {
+      "id": "5316271",
+      "time": "2027-01-02 22:40:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗軍方稱，襲擊目標是美國軍方的雷達系統、通訊基礎設施和油庫。"
+    },
+    {
+      "id": "5316270",
+      "time": "2027-01-02 22:39:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：船員安全且已清點人數，目前未報告環境影響。"
+    },
+    {
+      "id": "5316269",
+      "time": "2027-01-02 22:39:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：一艘油輪被不明拋射物擊中引發火災，目前已被撲滅。"
+    },
+    {
+      "id": "5316268",
+      "time": "2027-01-02 22:39:07",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗軍隊襲擊了位於科威特和阿聯酋的美國基地。"
+    },
+    {
+      "id": "5316267",
+      "time": "2027-01-02 22:38:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：收到一份關於沙烏地阿拉伯吉贊附近發生事件的報告。"
+    },
+    {
+      "id": "5316266",
+      "time": "2027-01-02 22:38:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：伊朗政權“積極尋求暗殺”美國官員，並將刺殺美國總統視為主要目標。"
+    },
+    {
+      "id": "5316265",
+      "time": "2027-01-02 22:38:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普稱伊朗的化學和生物武器庫是“不為世界所知的新威脅”。"
+    },
+    {
+      "id": "5316264",
+      "time": "2027-01-02 22:37:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普聲稱，伊朗曾策劃使用化學品、簡易爆炸裝置和無人機對他發動襲擊。"
+    },
+    {
+      "id": "5316263",
+      "time": "2027-01-02 22:37:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：“另一方”將會投降。"
+    },
+    {
+      "id": "5316262",
+      "time": "2027-01-02 22:36:53",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普聲稱，如果民主黨人與他團結一致，對伊朗的戰爭將“在一週內”結束。"
+    },
+    {
+      "id": "5316261",
+      "time": "2027-01-02 22:36:44",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "特朗普表示，伊朗曾陰謀針對北約和七國集團峰會。"
+    },
+    {
+      "id": "5316260",
+      "time": "2027-01-02 22:36:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：已識別出從伊朗向以色列發射的導彈。"
+    },
+    {
+      "id": "5316259",
+      "time": "2027-01-02 22:35:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：一些議員已經聽取了有關伊朗的簡報。"
+    },
+    {
+      "id": "5316258",
+      "time": "2027-01-02 22:35:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，解密檔案顯示伊朗的致命圖謀出現“前所未有的增加”。"
+    },
+    {
+      "id": "5316257",
+      "time": "2027-01-02 22:35:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：國會相關委員會將聽取簡報。"
+    },
+    {
+      "id": "5316256",
+      "time": "2027-01-02 22:34:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普舉行記者會 介紹對伊朗新一輪軍事打擊情況】美國總統特朗普當地時間1月2日在佛羅里達州海湖莊園舉行記者會，介紹對伊朗軍事打擊的有關情況。特朗普表示，前一晚美軍對伊朗發動的打擊，規模遠超“史詩怒火”行動的首輪打擊。特朗普稱，“首輪打擊已給伊朗造成嚴重且永久性的損害，使此次行動更易展開”。他表示，美軍在最新一輪行動中動用了大量軍機、導彈和無人機以及太空和海上作戰力量。 (央視新聞)"
+    },
+    {
+      "id": "5316255",
+      "time": "2027-01-02 22:34:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【海事機構警告中東地區涉海基礎設施或遭打擊】英國海上貿易行動辦公室1月2日更新航行安全通告說，當前中東局勢升級已使地區海上安全形勢發生重大變化，霍爾木茲海峽及其進出航道可能出現進一步軍事行動，中東地區涉海基礎設施也可能遭到打擊。（新華社）"
+    },
+    {
+      "id": "5316254",
+      "time": "2027-01-02 22:34:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談伊朗：我們嘗試過外交途徑，但耐心已經耗盡。"
+    },
+    {
+      "id": "5316253",
+      "time": "2027-01-02 22:34:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：伊朗目前的戰鬥能力遠低於一年前。"
+    },
+    {
+      "id": "5316252",
+      "time": "2027-01-02 22:33:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：對伊朗的經濟壓力將持續很長時間。"
+    },
+    {
+      "id": "5316251",
+      "time": "2027-01-02 22:33:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，美國已對伊朗實施歷史上“最強有力”的海陸封鎖。"
+    },
+    {
+      "id": "5316250",
+      "time": "2027-01-02 22:33:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普聲稱伊朗“沒有經濟、沒有海軍、沒有空軍”。"
+    },
+    {
+      "id": "5316249",
+      "time": "2027-01-02 22:32:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "巴基斯坦國際航空公司發言人表示，由於地區局勢，1月2日至3日取消了往返卡達、阿聯酋和沙烏地阿拉伯的12個航班。"
+    },
+    {
+      "id": "5316248",
+      "time": "2027-01-02 22:32:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普批評奧巴馬在伊朗問題上的做法，稱其“退縮了”，並給了德黑蘭“數十億美元現金”。"
+    },
+    {
+      "id": "5316247",
+      "time": "2027-01-02 22:32:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：其他總統都害怕伊朗。我不明白為什麼。但他們對我們撒了謊。他們一直在撒謊。"
+    },
+    {
+      "id": "5316246",
+      "time": "2027-01-02 22:31:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：美國打擊行動嚴重破壞了伊朗的武器庫存和軍工基礎。"
+    },
+    {
+      "id": "5316245",
+      "time": "2027-01-02 22:30:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談伊朗：他們比任何人都更執著於追求核武器。他們此前與我們達成諒解備忘錄，同意不發展核武器，事情本應到此為止。但他們欺騙了我們，他們一直在撒謊。"
+    },
+    {
+      "id": "5316244",
+      "time": "2027-01-02 22:30:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特要求居民非絕對必要不要外出。"
+    },
+    {
+      "id": "5316243",
+      "time": "2027-01-02 22:30:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：伊朗同意不發展核武器是撒謊。"
+    },
+    {
+      "id": "5316242",
+      "time": "2027-01-02 22:30:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普指責伊朗縱容胡塞武裝襲擊航運通道，並支援對以色列的襲擊。"
+    },
+    {
+      "id": "5316241",
+      "time": "2027-01-02 22:28:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿曼外交大臣稱接到伊朗外長阿拉格齊的電話。"
+    },
+    {
+      "id": "5316240",
+      "time": "2027-01-02 22:27:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們擁有委內瑞拉，我們擁有格陵蘭。這是兩個相當不錯的地方，不是嗎？"
+    },
+    {
+      "id": "5316239",
+      "time": "2027-01-02 22:26:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們現在對伊朗採取的行動，本應由歷任美國總統完成。"
+    },
+    {
+      "id": "5316238",
+      "time": "2027-01-02 22:26:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們在為勝利而戰，就像在委內瑞拉一樣。"
+    },
+    {
+      "id": "5316237",
+      "time": "2027-01-02 22:26:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：伊朗對鄰國的攻擊不可接受。"
+    },
+    {
+      "id": "5316236",
+      "time": "2027-01-02 22:26:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗緊急事務部門負責人稱，美國和以色列針對伊朗28個省份的空襲已造成至少161人死亡、765人受傷。"
+    },
+    {
+      "id": "5316235",
+      "time": "2027-01-02 22:25:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普稱伊朗47年來一直是“頭號恐怖主義國家支持者”。"
+    },
+    {
+      "id": "5316234",
+      "time": "2027-01-02 22:25:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普稱，47年來，美國一直是伊朗的“頭號目標”"
+    },
+    {
+      "id": "5316233",
+      "time": "2027-01-02 22:24:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：昨晚的襲擊規模遠超我們在“史詩狂怒”行動（Operation Epic Fury）中的首輪打擊；那次打擊已對敵方造成了極其嚴重且不可逆轉的破壞，使得後續行動變得輕鬆多了。"
+    },
+    {
+      "id": "5316232",
+      "time": "2027-01-02 22:23:09",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普：打擊旨在摧毀伊朗政權的威脅。美國動用了飛機、導彈、無人機、太空和海軍資產。"
+    },
+    {
+      "id": "5316231",
+      "time": "2027-01-02 22:22:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗最高領袖穆傑塔巴生死成謎：各方怎麼說？】\n以方：從“遇襲”到不確定\n1、一名以色列高階官員表示，以色列在襲擊發生後已向美國通報，稱有“強烈跡象”表明，哈梅內伊當時身處遭襲的建築群內。\n2、以色列國防軍發言人證實，以色列在夜間空襲中試圖擊殺伊朗最高領袖哈梅內伊，結果仍在評估中。\n3、以色列第12頻道電視臺援引訊息人士的話報道稱，伊朗最高領袖穆傑塔巴·哈梅內伊已遇襲身亡。\n4、以色列國家發言人哈加里表示，現在就斷言對穆傑塔巴·哈梅內伊的打擊結果還為時過早。\n\n美方：無法確認\n1、一位美國高階官員訊息人士透露，伊朗最高領袖穆傑塔巴·哈梅內伊在伊朗東北部遭遇暗殺未遂。\n2、美媒稱以色列認為伊朗最高領袖穆傑塔巴·哈梅內伊已身亡，但尚無法確認。 \n\n伊方：不正面回答\n1、伊朗最高領袖穆傑塔巴·哈梅內伊的社交媒體官方賬號2日更新動態，釋出一條帖文。帖文內容關於宗教，未提及美以重啟對伊朗軍事打擊。\n2、伊朗最高領袖穆傑塔巴·哈梅內伊的社交媒體賬號2日再次更新動態，帖文內容是:“親愛的同胞們，繼續保持警惕，積極投身於維護伊朗利益的行動中。”\n3、伊朗總參謀長阿卜杜拉希表示，伊朗軍隊在最高領袖穆傑塔巴·哈梅內伊的領導下正在攻擊敵人。\n4、伊朗伊斯蘭革命衛隊瓦希迪2日經由伊朗官方媒體回應說，敵人的這一做法是為了給那些企圖製造混亂、破壞伊朗國內局勢的人帶來希望。\n5、伊朗外交部長阿拉格齊2日接受美國有線電視新聞網電視連線採訪時表示，相信伊朗最高領袖穆傑塔巴·哈梅內伊“安然無恙”。\n\n其他：\n1、據英國《衛報》報道稱，伊朗已告知地區領導人，伊朗最高領袖穆傑塔巴·哈梅內伊未在美以空襲中身亡。報道未提供更多細節。\n2、中東媒體稱伊朗最高領袖穆傑塔巴·哈梅內伊在襲擊中身亡。"
+    },
+    {
+      "id": "5316230",
+      "time": "2027-01-02 22:21:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟外交與安全政策高階代表卡拉斯：將於週日召集外交事務理事會特別會議。"
+    },
+    {
+      "id": "5316229",
+      "time": "2027-01-02 22:21:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐以色列大使邁克·赫卡比： 誰執掌以色列政府並不重要。以色列與美國步調一致，都認識到以色列的敵人實際上首先是美國的敵人。 以色列一直只是開胃菜。美國才是主菜。"
+    },
+    {
+      "id": "5316228",
+      "time": "2027-01-02 22:19:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋沙迦將於1月2日至7日啟動遠端教學。"
+    },
+    {
+      "id": "5316227",
+      "time": "2027-01-02 22:19:21",
+      "tags": [
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "【Kpler ：霍爾木茲海峽石油運輸量可能已接近零】Kpler地緣政治風險主管米歇爾·布魯哈德估計，霍爾木茲海峽的石油運輸量“可能已接近零”，但仍有待最新航運資料確認。"
+    },
+    {
+      "id": "5316226",
+      "time": "2027-01-02 22:18:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【元旦假期第二天，湖南接待遊客964.32萬人次】據湖南日報，1月2日下午，記者從湖南省文化和旅遊廳獲悉，元旦假期第二天，根據手機信令大資料建模統計，全省當日接待遊客964.32萬人次，其中外省遊客104.20萬人次，佔比為10.81%；本省遊客860.12萬人次，佔比為89.19%。"
+    },
+    {
+      "id": "5316225",
+      "time": "2027-01-02 22:17:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗媒體2日報道說，美國和以色列當天對伊朗多地發動空襲，造成至少161人死亡。 （新華社）"
+    },
+    {
+      "id": "5316224",
+      "time": "2027-01-02 22:16:18",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "英國稱對塞普勒斯的威脅並未成為現實，警報已取消。"
+    },
+    {
+      "id": "5316223",
+      "time": "2027-01-02 22:15:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國稱，塞普勒斯駐軍出於防範目的啟動了空襲警報。"
+    },
+    {
+      "id": "5316222",
+      "time": "2027-01-02 22:14:59",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗稱美以空襲已造成161人死亡。"
+    },
+    {
+      "id": "5316221",
+      "time": "2027-01-02 22:13:26",
+      "tags": [
+        "公司",
+        "國際",
+        "原創"
+      ],
+      "text": "【特斯拉2026年銷量創新高 第四季度交付量超預期】特斯拉2026年售出184萬輛汽車，超過此前的年度銷量紀錄，Model Y跨界SUV持續熱銷提振了年底幾個月的業績。根據週六釋出的宣告，這家汽車製造商第四季度在全球交付511,037輛電動汽車，高於分析師預估平均值481,925輛。全年銷量超過了2023年的181萬輛，也終結了連續兩年的銷量下滑。"
+    },
+    {
+      "id": "5316220",
+      "time": "2027-01-02 22:12:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "德國政府發言人表示，默茨在與艾森科特的通話中呼籲儘快結束戰爭。"
+    },
+    {
+      "id": "5316219",
+      "time": "2027-01-02 22:08:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍稱出動200多架戰機和無人機打擊伊朗2】當地時間1月2日，以色列國防軍公佈了對伊朗發動首輪軍事打擊的畫面。據以軍稱，此輪行動出動了200多架以色列空軍戰鬥機和無人機。其中一段影片顯示，以軍打擊了伊朗軍人；另一段影片則記錄了對一處導彈發射陣地的襲擊。（央視）"
+    },
+    {
+      "id": "5316218",
+      "time": "2027-01-02 22:06:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "辛巴威國家媒體稱，鋰精礦出口禁令推遲至9月實施。"
+    },
+    {
+      "id": "5316217",
+      "time": "2027-01-02 22:05:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "特斯拉公司：第四季度部署了 20.7 GWH 的儲能產品。"
+    },
+    {
+      "id": "5316216",
+      "time": "2027-01-02 22:04:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "特斯拉公司：全年Model 3/Y產量1,790,910輛，交付量1,791,199輛。"
+    },
+    {
+      "id": "5316215",
+      "time": "2027-01-02 22:04:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基表示已與特朗普通話，討論了即將實現的停火以及向烏克蘭提供防空裝備事宜。"
+    },
+    {
+      "id": "5316214",
+      "time": "2027-01-02 22:03:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "特斯拉公司：第四季度其他車型產量為10,479輛，交付量為7,730輛。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202701023970007650",
+      "time": "2027-01-02 22:03:15",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【特斯拉第四季度交付量511037輛 同比增長22% 預估481925輛】特斯拉第四季度交付量511037輛，同比增長22%，預估481925輛；第四季度汽車產量506455輛，預估439405輛；其中，Model3/Y交付503307輛，其他車型交付7730輛；第四季度儲能產品部署量達到20.7GWh，創季度紀錄。全年交付量184萬輛，預估180萬輛，同比增長約12.2%。"
+    },
+    {
+      "id": "5316213",
+      "time": "2027-01-02 22:02:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "特斯拉公司：第四季度Model 3/Y產量為495,976輛，交付量為503,307輛。"
+    },
+    {
+      "id": "5316212",
+      "time": "2027-01-02 22:02:31",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "特斯拉：第四季度交付量511037輛，預估481925輛；2026年全年交付量184萬輛，預估180萬輛。"
+    },
+    {
+      "id": "5316211",
+      "time": "2027-01-02 22:01:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "特斯拉第四季度汽車產量506455輛，預估439405輛。"
+    },
+    {
+      "id": "5316210",
+      "time": "2027-01-02 22:01:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "特斯拉：2026全年汽車產量183萬輛，預估170萬."
+    },
+    {
+      "id": "5316209",
+      "time": "2027-01-02 22:00:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度航空：所有改道航班已從改道機場起飛，目前大多數航班正在前往原定目的地的途中。"
+    },
+    {
+      "id": "5316208",
+      "time": "2027-01-02 22:00:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列防長：在此次行動的初期階段，以色列和美國已經取得了重大的戰略成果；隨著時間推移，這些成果的全貌將愈發清晰。目前仍有許多工作要做。待任務完成後，我們將進行全面評估。"
+    },
+    {
+      "id": "5316207",
+      "time": "2027-01-02 21:57:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "【土耳其否認美以使用土領空打擊伊朗】土耳其2日否認美國和以色列使用土耳其領空對伊朗發動襲擊的訊息。土耳其總統府新聞局打擊虛假資訊中心當天在社交媒體上稱，部分媒體關於美國和以色列飛機使用土耳其領空的圖片報道與事實不符，土耳其始終堅定奉行維護地區穩定與安全的“原則性、透明化政策”。"
+    },
+    {
+      "id": "5316206",
+      "time": "2027-01-02 21:57:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "卡達譴責伊朗襲擊阿烏薩傑學院。"
+    },
+    {
+      "id": "5316205",
+      "time": "2027-01-02 21:54:22",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【以色列總理：以美旨在打擊伊朗核能力 行動才剛開始】當地時間1月2日，以色列總理埃森科特在當天舉行的內閣會議開幕式上表示，以色列與美國聯合開展的軍事行動經過長期籌備，並於週四晚間獲得以色列安全內閣批准。埃森科特表示，目前只是行動的開始，未來仍將面臨諸多挑戰。埃森科特表示，此次以美聯合軍事行動的核心目標是打擊伊朗的核能力，阻止伊朗獲得核武器，同時削弱伊朗近年來發展的其他非傳統軍事能力。他強調，此次軍事行動的目標明確、範圍有限，但局勢仍有可能進一步發展。以色列將努力在儘可能短的時間內取得最大成果，但目前行動才剛剛開始，未來仍可能出現諸多變化。（央視新聞）"
+    },
+    {
+      "id": "5316204",
+      "time": "2027-01-02 21:53:10",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【提醒：特朗普今晚22時將舉行新聞釋出會】特朗普將於北京時間今晚22時在海湖莊園舉行新聞釋出會，美參謀長聯席會議主席丹·凱恩將軍、國防部長皮特·赫格塞思、中央情報局局長約翰·拉特克利夫，以及國家情報總監傑伊·克萊頓將出席釋出會，介紹並記錄此次針對伊朗伊斯蘭共和國的軍事行動迄今取得的巨大成功。"
+    },
+    {
+      "id": "5316203",
+      "time": "2027-01-02 21:51:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐耶路撒冷大使館：由於敵對行動升級，所有美國大使館人員已被指示就地避難。"
+    },
+    {
+      "id": "5316202",
+      "time": "2027-01-02 21:51:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐塞普勒斯大使館警告工作人員就地避險。"
+    },
+    {
+      "id": "5316201",
+      "time": "2027-01-02 21:49:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗副總統要求為持久衝突做準備】伊朗第一副總統穆罕默德·禮薩·阿雷夫指示各部長及高階官員，在美以恢復打擊後，為持久衝突做好準備。 阿雷夫命令各政府機構確保基本公共服務不中斷，並指示各部長每日提交工作報告。"
+    },
+    {
+      "id": "5316200",
+      "time": "2027-01-02 21:47:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "兩枚飛行物在塞普勒斯英軍基地上空被攔截。"
+    },
+    {
+      "id": "5316199",
+      "time": "2027-01-02 21:47:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐阿聯酋大使館：指示所有人員留在家中。"
+    },
+    {
+      "id": "5316198",
+      "time": "2027-01-02 21:45:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：我想對地區各國和全世界說，如果伊朗獲得核能力，這將是一個全球性問題、地區性問題，當然也是以色列國的問題。"
+    },
+    {
+      "id": "5316197",
+      "time": "2027-01-02 21:44:57",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【伯克希爾2026年以四年來最大優勢跑贏標普500】在格雷格·阿貝爾接任CEO的首個完整年度（2026年），伯克希爾哈撒韋A類股跑贏標普500指數（含股息）9.1個百分點，創四年來最大優勢。受AI板塊回撥影響，伯克希爾B類股第四季度大漲17.9%，全年表現優於“七姐妹”中多數科技股。此外，美國政府推出的“特朗普賬戶”（Trump Accounts）被指靈感源自巴菲特的“雪球”複利理念；伯克希爾旗下喜詩糖果（See’s Candies）則於平安夜關閉了加州三家門店。"
+    },
+    {
+      "id": "5316196",
+      "time": "2027-01-02 21:44:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴林釋出潛在威脅警報。"
+    },
+    {
+      "id": "5316195",
+      "time": "2027-01-02 21:43:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達航空：從多哈出發的旅客，目前在哈馬德國際機場的值機暫停，至少要到當地時間（多哈）1月2日星期六晚上9點才恢復。"
+    },
+    {
+      "id": "5316194",
+      "time": "2027-01-02 21:43:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達航空：1月2日剩餘時間內，所有飛往多哈的航班均已取消，從倫敦希思羅機場、曼谷、卡薩布蘭卡、開羅、伊斯坦布林和巴黎出發的航班除外。"
+    },
+    {
+      "id": "5316193",
+      "time": "2027-01-02 21:43:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【阿拉格齊談及外交努力：此前的所有的選項都已不再適用】伊朗外交部長阿拉格齊在接受採訪時談及美伊此前的外交努力，表示：“此前所有的選項都已不再適用。”他指出，美國在此次襲擊發生前希望與伊朗舉行直接談判，而伊朗則希望透過間接談判的方式進行溝通，最終促成了諒解備忘錄（MOU）的達成。"
+    },
+    {
+      "id": "5316192",
+      "time": "2027-01-02 21:41:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特： 我們發動這場行動時，已經認識到由美國及其他各方主導的外交途徑已經失敗。 因此，要防止局勢出現極其嚴重的發展，並遏制對以色列國日益增長的威脅，唯一的辦法就是使用武力。"
+    },
+    {
+      "id": "5316191",
+      "time": "2027-01-02 21:41:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長向土耳其外長表示，伊朗正在打擊美國用於對伊朗實施侵略的基地、資產和軍事設施。"
+    },
+    {
+      "id": "5316190",
+      "time": "2027-01-02 21:39:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特談打擊伊朗： 這是一項經過長期籌備的聯合行動。內閣已於週四晚間批准了該行動。 這是以色列和美國的聯合行動。以色列國防軍和美國中央司令部一直在為這項計劃做準備。前12至14個小時在防守和進攻兩方面都非常成功。這僅僅是個開始，仍然面臨許多挑戰。"
+    },
+    {
+      "id": "5316189",
+      "time": "2027-01-02 21:38:24",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗打擊沙特阿聯酋石化設施】伊朗伊斯蘭革命衛隊發表宣告稱，“敵人無力在軍事上與伊朗武裝部隊抗衡，轉而襲擊伊朗石油設施、多家石化廠，由此開啟了戰爭的新篇章，而敵人必將無力承受由此產生的後果。作為對這一惡行的初步回應，不久前，伊朗革命衛隊航空航天部隊對沙特朱拜勒石化設施、阿聯酋魯韋斯煉油廠以及沙特塔努拉角煉油廠發動報復性打擊，重創上述設施。如果敵人再次襲擊伊朗工業和石油基礎設施，伊朗的回擊力度將是敵方襲擊力度的數倍。”（CCTV國際時訊）"
+    },
+    {
+      "id": "5316188",
+      "time": "2027-01-02 21:37:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗外長稱相信最高領袖“安然無恙”】伊朗外交部長阿拉格齊2日接受美國有線電視新聞網電視連線採訪時表示，相信伊朗最高領袖穆傑塔巴·哈梅內伊“安然無恙”。 “我本人還沒有聯絡過最高領袖，但我相信他安然無恙，你們很快就會看到結果。”阿拉格齊說。（新華社）"
+    },
+    {
+      "id": "5316187",
+      "time": "2027-01-02 21:35:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "科威特表示，目前正在應對來自伊朗的襲擊。"
+    },
+    {
+      "id": "5316186",
+      "time": "2027-01-02 21:35:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美中央司令部：美軍艦向伊朗軍事目標發射“戰斧”巡航導彈】美國中央司令部1月2日凌晨在社交平臺X釋出內容顯示，部署在中東的一艘美國海軍驅逐艦向伊朗軍事目標發射“戰斧”巡航導彈。中央司令部稱，美軍已恢復代號為“史詩怒火”的軍事行動，正在打擊伊朗伊斯蘭革命衛隊構成的威脅。中央司令部未透露具體打擊地點、導彈數量或傷亡情況。（央視）"
+    },
+    {
+      "id": "5316185",
+      "time": "2027-01-02 21:34:33",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國國務院：美國駐耶路撒冷大使館將於1月4日（週一）關閉，包括耶路撒冷和特拉維夫的領事部門。"
+    },
+    {
+      "id": "5316184",
+      "time": "2027-01-02 21:34:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍60架戰機轟炸伊朗核設施】據以色列第12頻道電視臺報道，一名以色列軍方官員表示，以色列空軍今天（1月2日）對伊朗納坦茲鈾濃縮設施發動的空襲，其規模和打擊力度“均超過此前針對該設施的襲擊”。這名官員稱，約有60架戰機參與了對納坦茲核設施的大規模空襲，“行動旨在造成難以修復的嚴重破壞，使伊朗需要耗費很長時間才能恢復設施執行，甚至可能被迫從頭開始重建”。以色列軍方評估認為，伊朗估計擁有的約400公斤丰度為60%的濃縮鈾，其中一部分儲存在納坦茲核設施的地下區域。這名官員表示，此次襲擊旨在摧毀並掩埋這些地下區域，至少在一段時間內阻止伊朗獲取這些濃縮鈾。（CCTV國際時訊）"
+    },
+    {
+      "id": "5316183",
+      "time": "2027-01-02 21:32:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國首相伯納姆表示，英國不支援對伊朗發動打擊。"
+    },
+    {
+      "id": "5316182",
+      "time": "2027-01-02 21:31:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克石油部訊息人士稱，該國南部港口石油出口因地區局勢惡化全面停止。（央視新聞）"
+    },
+    {
+      "id": "5316181",
+      "time": "2027-01-02 21:29:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "【被要求明確表態“是否支援美國行動”，高市又答非所問：敦促美以伊尊重國際法】針對美國和以色列對伊朗的最新一次軍事打擊，高市早苗1月2日在社交媒體上釋出了兩條帖文。不過，《朝日新聞》稱，在帖文中高市避免對美方行動做出直接評價。 2日晚些時候，高市早苗接受記者採訪時被要求就此事明確表態。記者向高市表示：“針對美國和以色列去年對伊朗的襲擊，日本政府沒有就‘此舉是否符合國際法’明確表態。日本政府一再宣揚基於‘法治’的國際秩序，對於美方的最新行動，日本政府是支援還是譴責，請明確表達日本政府的立場。” 根據現場影片，當記者說到“日本政府是支援還是譴責”時，高市的表情有明顯變化。 《讀賣新聞》、日本電視臺等日媒稱，在回答上述提問時，高市再次避開對美方行動做出明確評價。她聲稱：“（日方）敦促包括美國、以色列、伊朗在內的所有當事國尊重國際法。”（環球網）"
+    },
+    {
+      "id": "5316180",
+      "time": "2027-01-02 21:26:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "土耳其外交部：深感擔憂，美國和以色列對伊朗的打擊以及伊朗的報復可能導致規模更大、破壞性更強的戰爭。"
+    },
+    {
+      "id": "5316179",
+      "time": "2027-01-02 21:25:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊（IRGC）：如果敵人膽敢進一步侵犯伊朗的工業和石油基礎設施，我們的回應將是數倍於此的打擊。"
+    },
+    {
+      "id": "5316178",
+      "time": "2027-01-02 21:25:45",
+      "tags": [
+        "觀點",
+        "國際"
+      ],
+      "text": "【專家談特朗普再襲伊朗：有為美國新國會“埋雷”的考慮】西北大學國際戰略研究中心主任、以色列研究中心主任王晉向記者表示，特朗普從自身考慮再襲伊朗，有為美國新國會“埋雷”的考慮，使得在混亂中繼續由自己主導對外政策。同時以色列予以配合，削弱伊朗的國家能力，但並非以更迭伊朗政權為目標。（第一財經）"
+    },
+    {
+      "id": "5316177",
+      "time": "2027-01-02 21:25:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "羅馬尼亞國防部表示，羅馬尼亞使用法國“西北風”系統擊落了一架侵入國家領空的無人機。"
+    },
+    {
+      "id": "5316176",
+      "time": "2027-01-02 21:24:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐巴林和科威特大使館遭到空襲。"
+    },
+    {
+      "id": "5316175",
+      "time": "2027-01-02 21:24:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭革命衛隊稱，襲擊沙烏地阿拉伯的拉斯坦努拉、朱拜勒以及阿聯酋的魯韋斯。"
+    },
+    {
+      "id": "5316174",
+      "time": "2027-01-02 21:23:14",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭革命衛隊表示，已對阿聯酋和沙烏地阿拉伯的石化基礎設施發動襲擊。"
+    },
+    {
+      "id": "5316173",
+      "time": "2027-01-02 21:21:31",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：伊朗最高領袖並未遇難。霍爾木茲海峽現已關閉。"
+    },
+    {
+      "id": "5316171",
+      "time": "2027-01-02 21:20:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：伊朗多位中層官員遇害。"
+    },
+    {
+      "id": "5316169",
+      "time": "2027-01-02 21:17:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士表示，由於安全形勢惡化，伊拉克南部所有碼頭的石油出口均已暫停。"
+    },
+    {
+      "id": "5316168",
+      "time": "2027-01-02 21:17:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗前國防部代理部長伊本·禮薩准將和妻子在美國和以色列發動的襲擊中遇難。"
+    },
+    {
+      "id": "5316167",
+      "time": "2027-01-02 21:15:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿曼暫停MINA AL FAHAL港的石油裝載作業。"
+    },
+    {
+      "id": "5316166",
+      "time": "2027-01-02 21:14:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗當局稱，美國和以色列的襲擊擊中伊朗一家汽車工廠，造成27人死亡。"
+    },
+    {
+      "id": "5316165",
+      "time": "2027-01-02 21:11:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿曼暫停蘇哈爾港和馬斯喀特港的船對船石油運輸作業。"
+    },
+    {
+      "id": "5316164",
+      "time": "2027-01-02 21:11:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿曼暫停米納法哈爾港的石油裝載作業。"
+    },
+    {
+      "id": "5316163",
+      "time": "2027-01-02 21:09:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗曬出紅布遮面的神秘大殺器 並配文“導彈之父” “很快再見”】面對美以新一輪大規模打擊，伊朗迅速啟動代號“明確勝利”的反擊行動，導彈直指以色列本土與中東美軍多處據點。戰火重燃之際，伊朗伊斯蘭革命衛隊航空航天部隊2日在社交媒體釋出了一張意味深長的圖片：紅色幕布掩蓋著一款神秘導彈，並配文“導彈之父”“很快再見”。隨著伊朗密集發射導彈，大批以色列民眾緊急進入避難設施。（央視網）"
+    },
+    {
+      "id": "5316162",
+      "time": "2027-01-02 21:07:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯就Al Udayd可能存在的危險釋出警報。"
+    },
     {
       "id": "5316009",
       "time": "2027-01-02 17:47:32",
