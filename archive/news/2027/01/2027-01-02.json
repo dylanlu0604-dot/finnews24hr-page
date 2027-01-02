@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "count": 1232,
+  "count": 1233,
   "items": [
     {
       "id": "mkt:01a2d720-51f5-7772-a662-f0e8b5515f2d",
@@ -9,6 +9,15 @@
         "MKT News"
       ],
       "text": "White House press secretary Waltz said people were eager to drive a wedge between the president and vice president. He said it was wise and prudent for them not to appear together and that they remained in close communication."
+    },
+    {
+      "id": "5316460",
+      "time": "2027-01-02 23:59:07",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方表示，對伊朗的軍事行動正在進入第二階段。以軍還稱，評估顯示對伊朗的打擊取得了重大成果。以軍表示，10小時內已有50至60架飛機襲擊了納坦茲核設施。"
     },
     {
       "id": "5316459",
