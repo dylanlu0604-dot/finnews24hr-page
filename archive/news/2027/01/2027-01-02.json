@@ -1,7 +1,63 @@
 {
   "date": "2027-01-02",
-  "count": 1215,
+  "count": 1222,
   "items": [
+    {
+      "id": "5316453",
+      "time": "2027-01-02 23:55:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴林內政部發布新的危險警報，要求公民和居民前往最近的安全地點，警報聲再次響起。此時距離上一次解除警報約一小時。"
+    },
+    {
+      "id": "mkt:01a2d71c-5983-7772-a662-d371b597dded",
+      "time": "2027-01-02 23:54:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "White House press secretary Waltz said Vice President Vance would not attend today's press briefing due to security concerns."
+    },
+    {
+      "id": "mkt:01a2d71b-ad03-7772-a662-cb2047909dda",
+      "time": "2027-01-02 23:54:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan’s foreign minister: The regional quadrilateral mechanism will hold a video conference today."
+    },
+    {
+      "id": "5316452",
+      "time": "2027-01-02 23:53:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮新聞秘書沃爾茨：對方會大肆宣傳、虛張聲勢、撒謊、重複使用舊畫面，並試圖誤導外界，因為他們必須顯得比實際更強大，才能維持對本國民眾的控制。"
+    },
+    {
+      "id": "5316451",
+      "time": "2027-01-02 23:53:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "記者：副總統萬斯不在這裡，有什麼原因嗎？\n\n白宮新聞秘書沃爾茨：從行動安全的角度看，總統和副總統在正常情況下不會一直待在同一地點。"
+    },
+    {
+      "id": "5316450",
+      "time": "2027-01-02 23:52:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴基斯坦外交部長伊沙克·達爾表示，“地區四方”今天將透過影片舉行會議。"
+    },
+    {
+      "id": "5316449",
+      "time": "2027-01-02 23:52:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮新聞秘書沃爾茨談古巴無人機：小東西也可能產生巨大且毀滅性的影響。"
+    },
     {
       "id": "5316448",
       "time": "2027-01-02 23:51:06",
